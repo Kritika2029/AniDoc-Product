@@ -7,13 +7,14 @@ import { getStorage } from "firebase/storage";
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
+// Replace the below config object with your own Firebase project configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBKMtCLrBvloCM_V2TpzOpEbUAwqiW5Dsk",
-  authDomain: "petaid-4dbcc.firebaseapp.com",
-  projectId: "petaid-4dbcc",
-  storageBucket: "petaid-4dbcc.firebasestorage.app",
-  messagingSenderId: "581604152966",
-  appId: "1:581604152966:web:a79d55225e31068cd42307"
+  apiKey: "  ",
+  authDomain: " ",
+  projectId: " ",
+  storageBucket: " ",
+  messagingSenderId: " ",
+  appId: " "
 };
 
 // Initialize Firebase
