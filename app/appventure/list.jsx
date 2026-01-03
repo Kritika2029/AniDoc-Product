@@ -76,7 +76,7 @@ const VendorProductForm = () => {
     if (!image) return null;
 
     try {
-      const apiKey = "563433512c4e70c0fbe92a93a30bddee"; // 🔴 Replace with your actual ImgBB API Key
+      const apiKey = " "; // 🔴 Replace with your actual ImgBB API Key
       const formData = new FormData();
 
       formData.append("image", {
